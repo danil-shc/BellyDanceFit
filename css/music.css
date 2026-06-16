@@ -1,0 +1,172 @@
+body {
+  background-image: url("../images/main_search.webp");
+}
+
+.content_inner {
+  width: 1179px;
+}
+
+.footer {
+  margin-top: 40px;
+}
+
+.content_top {
+  width: auto;
+  color: var(--light-orange);
+}
+
+.content_block {
+  gap: 32px;
+}
+
+.header {
+  margin-bottom: 40px;
+}
+
+.content_top-show_all-mobile {
+  display: none;
+}
+
+@media screen and (max-width:1280px) {
+  body {
+    background-image: url("../images/main_search.webp");
+  }
+
+  .content_inner {
+    width: 660px;
+    padding: 0;
+    margin: 0 auto;
+  }
+
+  .content_top {
+    width: 660px;
+    gap: 0;
+  }
+
+  .content_block-title {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 140%;
+  }
+
+  .content_block-video,
+  .content_block-music,
+  .content_block-events {
+    gap: 16px;
+  }
+
+  .content_block-events-list {
+    gap: 12px;
+  }
+
+  .content_block-events-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .content_block-events-info {
+    gap: 8px;
+  }
+
+  .content_block-events-extra-row {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .content_top-title {
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 140%;
+  }
+
+  .content_block-music-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 32px 12px;
+  }
+
+  .content_block-music-item{
+    width: 122px;
+  }
+
+  section.header{
+    margin-bottom: 0;
+  }
+
+  .footer{
+    margin-top: 0;
+  }
+}
+
+@media screen and (max-width: 720px) {
+  .content_block-music-volume-range {
+    display: none;
+  }
+
+  .content_block-music-item {
+    width: 106px;
+  }
+
+  .content_block-events-item {
+    width: 166px;
+  }
+
+  .content_top {
+    width: 348px;
+  }
+
+  .content_top-text {
+    font-weight: 200;
+    font-size: 12px;
+    line-height: 140%;
+  }
+
+  .content_inner {
+    width: 348px;
+    padding: 0;
+    margin: 0 auto;
+  }
+
+  section.header {
+    margin-bottom: 16px;
+  }
+
+  footer.footer {
+    margin-top: 16px;
+  }
+
+  .content_block-music-list {
+    display: grid;
+    grid-template-columns: repeat(3, 105px);
+    gap: 16px;
+  }
+
+  .content_top-show_all {
+    display: none;
+  }
+
+  .content_block-music-title {
+    font-weight: 200;
+    font-size: 12px;
+    line-height: 140%;
+  }
+
+  .content_top-show_all-mobile {
+    display: inline-flex;
+    width: 130px;
+    font-weight: 200;
+    font-size: 12px;
+    line-height: 140%;
+    border-radius: 8px;
+    padding: 6px 16px;
+    white-space: nowrap;
+  }
+
+  .content_inner {
+    gap: 16px;
+  }
+
+  .content_block{
+    gap: 16px;
+  }
+}

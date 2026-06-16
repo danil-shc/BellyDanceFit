@@ -1,0 +1,134 @@
+body {
+  background-image: url("../images/main_dance.webp");
+}
+
+.footer {
+  margin-top: 40px;
+}
+
+.header {
+  margin-bottom: 40px;
+}
+
+.content_top-text {
+  white-space: nowrap;
+}
+
+@media screen and (max-width:1280px) {
+  body {
+    background-image: url("../images/dance_bg_780.webp");
+  }
+
+  .header {
+    margin-bottom: 0px;
+  }
+
+  .content_inner {
+    width: 556px;
+    padding: 0 60px;
+    margin: 0;
+    margin-right: auto;
+  }
+
+  .content_top {
+    width: 418px;
+  }
+
+  .content_block-title {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 140%;
+  }
+
+  .content_block-video,
+  .content_block-music,
+  .content_block-events {
+    gap: 16px;
+  }
+
+  .content_block-events-list {
+    gap: 12px;
+  }
+
+  .content_block-events-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .content_block-events-info {
+    gap: 8px;
+  }
+
+  .content_block-events-extra-row {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .content_block-music-list {
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    gap: 12px;
+  }
+
+  .content_block-music-item {
+    width: 100px;
+  }
+
+  .footer {
+    margin-top: 0;
+  }
+
+  .content_block {
+    gap: 32px;
+  }
+}
+
+@media screen and (max-width: 720px) {
+  body {
+    background-image: url("../images/dance_bg_380.webp");
+  }
+
+  .content_block-music-volume-range {
+    display: none;
+  }
+
+  .content_block-music-item {
+    width: 106px;
+  }
+
+  .content_block-events-item {
+    width: 166px;
+  }
+
+  .content_top {
+    width: 348px;
+  }
+
+  .content_top-text {
+    font-weight: 200;
+    font-size: 12px;
+    line-height: 140%;
+  }
+
+  .content_inner {
+    width: 348px;
+    padding: 0;
+    margin: 0 auto;
+  }
+
+  .header {
+    margin-bottom: 16px;
+  }
+
+  .footer {
+    margin-top: 16px;
+  }
+
+  .content_inner {
+    gap: 16px;
+  }
+
+  .content_block-events-city {
+    font-size: 12px;
+  }
+}

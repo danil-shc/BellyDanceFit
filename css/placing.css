@@ -1,0 +1,251 @@
+body {
+  background-image: url("../images/main_search.webp") !important;
+}
+
+.content_block {
+  gap: 32px;
+}
+
+.content_inner {
+  width: 1179px;
+}
+
+.footer {
+  margin-top: 40px;
+}
+
+.content_top {
+  width: 979px;
+}
+
+section.header {
+  margin-bottom: 40px;
+}
+
+.content_top-title {
+  color: var(--light-orange);
+}
+
+.content_block-title {
+  color: var(--white);
+}
+
+.content_block-orders_bought-text {
+  color: var(--white);
+}
+
+.content_block-orders_bought {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.content_block-orders_selected {
+  display: flex;
+  gap: 20px;
+}
+
+/* Блок с заказами */
+
+.content_block-orders_item {
+  border: 1px solid var(--light-orange);
+  border-radius: 8px;
+  padding: 24px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  color: var(--white);
+}
+
+.content_block-orders_title {
+  color: var(--white);
+  display: flex;
+  gap: 40px;
+}
+
+.content_block-orders_text {
+  display: flex;
+  gap: 20px;
+}
+
+.content_block-orders_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* мини-видео */
+
+.content_block-orders_videos {
+  display: flex;
+  gap: 20px;
+}
+
+.content_block-orders_video {
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.orders_video-cover {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #444;
+  height: 120px;
+}
+
+.orders_video-cover_img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.orders_video-play {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.orders_video-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.orders_video-footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.orders_video-tag {
+  color: var(--transparent-orange);
+}
+
+.content_block-orders_btn {
+  border: 2px solid var(--light-orange);
+  border-radius: 8px;
+  padding: 6px 16px;
+  box-shadow: 0 0 4px 0 var(--light-orange);
+  background: var(--violet);
+  text-decoration: none;
+  color: var(--light-orange);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  align-self: flex-start;
+}
+
+.content_top-title--error {
+  color: var(--red);
+}
+
+.content_block-orders_text-error {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.content_block-orders_error-text {
+  color: var(--red);
+}
+
+.content_block-orders_retry-icon {
+  font-size: 14px;
+  line-height: 1;
+}
+
+@media screen and (max-width:1280px) {
+  .content_block-video-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  section.header {
+    margin-bottom: 0;
+  }
+
+  footer.footer {
+    margin-top: 0;
+  }
+
+  .content_block-orders_video {
+    width: 196px;
+  }
+
+  .content_block-orders_text-error{
+    gap: 16px;
+  }
+
+  .content_block-orders_btn-label{
+    font-size: 12px !important;
+  }
+
+  .content_block-orders_btn span{
+    font-size: 17px;
+  }
+
+  .content_block-orders_btn {
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 720px) {
+  .content_block-orders_number {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 140%;
+  }
+
+  .content_block-orders_videos {
+    display: grid;
+  }
+
+  .content_block-video-list {
+    display: grid;
+    grid-template-columns: repeat(2, 166px);
+    gap: 16px;
+  }
+
+  .content_block-orders_btn-label {
+    font-weight: 200;
+    font-size: 12px;
+    line-height: 140%;
+  }
+
+  .content_block-orders_text-error {
+    gap: 16px;
+  }
+  
+  section.header{
+    margin-bottom: 16px;
+  }
+
+  footer.footer {
+    margin-top: 16px;
+  }
+
+  .content_inner {
+    gap: 16px;
+  }
+
+  .content_block-orders_btn{
+    padding: 6px 12px;
+  }
+}

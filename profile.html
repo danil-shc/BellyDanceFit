@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/profile.css">
+  <link rel="stylesheet" href="css/adaptive.css">
+  <title>Belly</title>
+</head>
+
+<body>
+  <section class="header">
+    <div class="container">
+      <div class="header_inner">
+        <h2 class="header_inner-logo headers">Логотип</h2>
+        <nav class="header_nav" aria-label="Главное меню">
+          <ul class="header_nav-list">
+            <li class="header_nav-item">
+              <a href="#about" class="header_nav-link text">О нас</a>
+            </li>
+            <li class="header_nav-item">
+              <a href="#news" class="header_nav-link text">Новости</a>
+            </li>
+            <li class="header_nav-item">
+              <a href="#contacts" class="header_nav-link text">Контакты</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="header_contacts">
+          <a class="header_icon-link" href="#" data-login-trigger="true" aria-label="Личный кабинет">
+            <span class="material-symbols-outlined">
+              account_circle
+            </span>
+          </a>
+
+          <a class="header_icon-link" href="#" aria-label="Корзина">
+            <span class="material-symbols-outlined">
+              shopping_cart
+            </span>
+          </a>
+
+          <a class="header_icon-link" href="#" aria-label="WhatsApp">
+            <svg width="24" height="24" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M2.09 13.455L2.5817 13.7126L2.7335 13.394L2.53 13.11L2.09 13.455ZM3.63 15.065L3.96 14.605L3.6883 14.3922L3.3836 14.5509L3.63 15.065ZM0.55 16.675L0.0583 16.4174C0.00680623 16.5252 -0.0109636 16.6473 0.00750204 16.7663C0.0259677 16.8853 0.0797349 16.9952 0.161204 17.0805C0.242674 17.1658 0.347725 17.2221 0.46151 17.2416C0.575295 17.2611 0.69206 17.2427 0.7953 17.189L0.55 16.675ZM4.95 5.175L4.6453 4.6966C4.56989 4.74906 4.50805 4.82017 4.46526 4.90363C4.42246 4.98709 4.40005 5.08031 4.4 5.175H4.95ZM11.55 12.075V12.65C11.6406 12.6499 11.7297 12.6265 11.8096 12.5818C11.8894 12.537 11.9574 12.4724 12.0076 12.3935L11.55 12.075ZM0 8.625C0 10.5662 0.6138 12.359 1.65 13.8L2.53 13.11C1.59963 11.8173 1.09761 10.2428 1.1 8.625H0ZM8.25 0C6.06196 0 3.96354 0.908702 2.41637 2.5262C0.869194 4.1437 0 6.3375 0 8.625H1.1C1.1 6.6425 1.8533 4.74121 3.19419 3.33938C4.53507 1.93754 6.3537 1.15 8.25 1.15V0ZM16.5 8.625C16.5 6.3375 15.6308 4.1437 14.0836 2.5262C12.5365 0.908702 10.438 0 8.25 0V1.15C9.18895 1.15 10.1187 1.34335 10.9862 1.719C11.8537 2.09465 12.6419 2.64526 13.3058 3.33938C13.9698 4.03349 14.4964 4.85753 14.8557 5.76444C15.2151 6.67135 15.4 7.64337 15.4 8.625H16.5ZM8.25 17.25C10.438 17.25 12.5365 16.3413 14.0836 14.7238C15.6308 13.1063 16.5 10.9125 16.5 8.625H15.4C15.4 9.60663 15.2151 10.5786 14.8557 11.4856C14.4964 12.3925 13.9698 13.2165 13.3058 13.9106C12.6419 14.6047 11.8537 15.1553 10.9862 15.531C10.1187 15.9066 9.18895 16.1 8.25 16.1V17.25ZM3.3 15.525C4.72692 16.647 6.46456 17.2525 8.25 17.25V16.1C6.70257 16.1025 5.19651 15.5777 3.96 14.605L3.3 15.525ZM0.7953 17.189L3.8753 15.579L3.3836 14.5509L0.3025 16.1609L0.7953 17.189ZM1.5972 13.1985L0.0572 16.4185L1.0406 16.9326L2.5817 13.7126L1.5972 13.1985ZM4.4 5.175V6.325H5.5V5.175H4.4ZM10.45 12.65H11.55V11.5H10.45V12.65ZM4.4 6.325C4.4 8.00249 5.03741 9.61128 6.172 10.7974C7.3066 11.9836 8.84544 12.65 10.45 12.65V11.5C9.13718 11.5 7.87813 10.9548 6.94982 9.98427C6.02152 9.01377 5.5 7.69749 5.5 6.325H4.4ZM5.2547 5.6534L5.4901 5.4901L4.8796 4.5333L4.6453 4.6966L5.2547 5.6534ZM6.3371 5.8742L6.4911 6.8356L7.5757 6.647L7.4217 5.68445L6.3371 5.8742ZM6.2535 7.40945L5.1953 8.1466L5.8047 9.1034L6.8629 8.36625L6.2535 7.40945ZM6.4911 6.8356C6.50868 6.94502 6.4956 7.05742 6.45344 7.15924C6.41128 7.26106 6.34184 7.34796 6.2535 7.40945L6.8629 8.36625C7.12754 8.18195 7.3356 7.92164 7.46206 7.61663C7.58852 7.31162 7.62798 6.9749 7.5757 6.647L6.4911 6.8356ZM5.4901 5.4901C5.56653 5.43697 5.65445 5.40469 5.74587 5.39619C5.83729 5.38768 5.92929 5.40323 6.01348 5.44141C6.09768 5.47959 6.1714 5.5392 6.22792 5.61479C6.28445 5.69038 6.32198 5.77956 6.3371 5.8742L7.4217 5.68445C7.37627 5.40045 7.26357 5.13286 7.09386 4.90608C6.92415 4.67929 6.70284 4.50053 6.45011 4.38608C6.19738 4.27164 5.92127 4.22515 5.64695 4.25086C5.37263 4.27658 5.10883 4.37367 4.8796 4.5333L5.4901 5.4901ZM12.0076 12.3935L12.1638 12.1486L11.2486 11.5103L11.0924 11.7564L12.0076 12.3935ZM11.0616 9.49095L10.142 9.32995L9.9616 10.465L10.8812 10.6248L11.0616 9.49095ZM8.4975 10.0751L7.7924 11.1814L8.7076 11.8185L9.4127 10.7122L8.4975 10.0751ZM10.142 9.32995C9.82835 9.27529 9.50628 9.31655 9.21453 9.44875C8.92278 9.58096 8.67378 9.79848 8.4975 10.0751L9.4127 10.7122C9.47152 10.6199 9.55463 10.5473 9.65203 10.5032C9.74942 10.4591 9.85694 10.4455 9.9616 10.4638L10.142 9.32995ZM12.1638 12.1486C12.3165 11.9089 12.4094 11.6332 12.434 11.3464C12.4586 11.0596 12.4141 10.7709 12.3046 10.5067C12.1951 10.2425 12.0242 10.0111 11.8072 9.83369C11.5903 9.65627 11.3343 9.53844 11.0627 9.49095L10.8812 10.6248C10.9717 10.6407 11.057 10.6799 11.1293 10.739C11.2016 10.7981 11.2586 10.8751 11.2952 10.9632C11.3317 11.0512 11.3466 11.1474 11.3384 11.2429C11.3303 11.3385 11.2994 11.4304 11.2486 11.5103L12.1638 12.1486Z"
+                fill="#FC9E4F" />
+            </svg>
+          </a>
+
+          <a class="header_icon-link header_icon-link-burger" href="#" aria-label="Корзина">
+            <span class="material-symbols-outlined">
+              dehaze
+            </span>
+          </a>
+          <a class="header_phone text" href="tel:+79111111111">
+            +7 911 111-11-11
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content">
+    <div class="container">
+      <div class="content_inner">
+        <nav class="bread" aria-label="Хлебные крошки">
+          <ul class="bread_list">
+            <li class="bread_item">
+              <a class="bread_link add-text" href="/">Главная</a>
+              <span class="bread_separator add-text">/</span>
+            </li>
+          </ul>
+        </nav>
+        <div class="content_top">
+          <h2 class="content_top-title headers">Профиль</h2>
+        </div>
+        <nav class="profile_nav" aria-label="Меню профиля">
+          <ul class="profile_nav-list">
+            <li class="profile_nav-item">
+              <a href="#" class="profile_nav-link profile_nav-link-active sub-headers" data-tab="basket">Корзина</a>
+            </li>
+            <li class="profile_nav-item">
+              <a href="#" class="profile_nav-link sub-headers" data-tab="orders">Заказы</a>
+            </li>
+            <li class="profile_nav-item">
+              <a href="#" class="profile_nav-link profile_nav-link-video sub-headers" data-tab="selled">Купленные
+                видео</a>
+            </li>
+            <li class="profile_nav-item">
+              <a href="#" class="profile_nav-link sub-headers" data-tab="settings">Настройки</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="content_block content_block-basket profile_tab profile_tab-active" data-tab-panel="basket">
+          <div class="content_block-video">
+            <div class="content_block-video-item">
+              <label class="content_block_video-checkbox">
+                <input class="content_block_video-checkbox-input" type="checkbox" name="cart-item" value="1" />
+                <span class="content_block_video-checkbox-box">
+                  <span class="content_block_video-checkbox-mark"></span>
+                </span>
+              </label>
+              <a class="content_block-video-cover" href="#">
+                <img class="content_block-video-cover-img" src="images/video1.webp" alt="Название видео в 1 строку" />
+
+                <button class="content_block-video-play" type="button" aria-label="Смотреть видео">
+                  <svg width="36" height="42" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M36 20.7842L0 41.5688V-0.000429153L36 20.7842Z" fill="#FFEED6" />
+                  </svg>
+                </button>
+              </a>
+
+              <div class="content_block-video-info">
+                <div class="content_block-video-top">
+                  <span class="content_block-video-price text">1000 ₽</span>
+                  <a class="content_block-video-buy add-text" href="#">Купить</a>
+                </div>
+                <h4 class="content_block-video-title text">
+                  Название видео в 1 строку
+                </h4>
+                <p class="content_block-video-desc add-text">
+                  Небольшое описание видео в несколько строчек, для кого оно,
+                  что в этом видео, кому подходит и тому подобное.
+                </p>
+              </div>
+            </div>
+            <div class="content_block-video-item">
+              <label class="content_block_video-checkbox">
+                <input class="content_block_video-checkbox-input" type="checkbox" name="cart-item" value="1" />
+                <span class="content_block_video-checkbox-box">
+                  <span class="content_block_video-checkbox-mark"></span>
+                </span>
+              </label>
+              <a class="content_block-video-cover" href="#">
+
+                <img class="content_block-video-cover-img" src="images/video.webp" alt="Название видео в 1 строку" />
+
+                <button class="content_block-video-play" type="button" aria-label="Смотреть видео">
+                  <svg width="36" height="42" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M36 20.7842L0 41.5688V-0.000429153L36 20.7842Z" fill="#FFEED6" />
+                  </svg>
+                </button>
+              </a>
+
+              <div class="content_block-video-info">
+                <div class="content_block-video-top">
+                  <span class="content_block-video-price text">1270 ₽</span>
+                  <a class="content_block-video-buy add-text" href="#">Купить</a>
+                </div>
+                <h4 class="content_block-video-title text">
+                  Название видео в 1 строку
+                </h4>
+                <p class="content_block-video-desc add-text">
+                  Небольшое описание видео в несколько строчек, для кого оно,
+                  что в этом видео, кому подходит и тому подобное.
+                </p>
+              </div>
+            </div>
+            <div class="content_block-video-item">
+              <label class="content_block_video-checkbox">
+                <input class="content_block_video-checkbox-input" type="checkbox" name="cart-item" value="1" />
+                <span class="content_block_video-checkbox-box">
+                  <span class="content_block_video-checkbox-mark"></span>
+                </span>
+              </label>
+              <a class="content_block-video-cover" href="#">
+
+                <img class="content_block-video-cover-img" src="images/video16.webp" alt="Название видео в 1 строку" />
+
+                <button class="content_block-video-play" type="button" aria-label="Смотреть видео">
+                  <svg width="36" height="42" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M36 20.7842L0 41.5688V-0.000429153L36 20.7842Z" fill="#FFEED6" />
+                  </svg>
+                </button>
+              </a>
+
+              <div class="content_block-video-info">
+                <div class="content_block-video-top">
+                  <span class="content_block-video-price text">940 ₽</span>
+                  <a class="content_block-video-buy add-text" href="#">Купить</a>
+                </div>
+                <h4 class="content_block-video-title text">
+                  Название видео в 1 строку
+                </h4>
+                <p class="content_block-video-desc add-text">
+                  Небольшое описание видео в несколько строчек, для кого оно,
+                  что в этом видео, кому подходит и тому подобное.
+                </p>
+              </div>
+            </div>
+            <div class="content_block-video-item">
+              <label class="content_block_video-checkbox">
+                <input class="content_block_video-checkbox-input" type="checkbox" name="cart-item" value="1" />
+                <span class="content_block_video-checkbox-box">
+                  <span class="content_block_video-checkbox-mark"></span>
+                </span>
+              </label>
+              <a class="content_block-video-cover" href="#">
+
+                <img class="content_block-video-cover-img" src="images/video3.webp" alt="Название видео в 1 строку" />
+
+                <button class="content_block-video-play" type="button" aria-label="Смотреть видео">
+                  <svg width="36" height="42" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M36 20.7842L0 41.5688V-0.000429153L36 20.7842Z" fill="#FFEED6" />
+                  </svg>
+                </button>
+              </a>
+
+              <div class="content_block-video-info">
+                <div class="content_block-video-top">
+                  <span class="content_block-video-price text">1050 ₽</span>
+                  <a class="content_block-video-buy add-text" href="#">Купить</a>
+                </div>
+                <h4 class="content_block-video-title text">
+                  Название видео в 1 строку
+                </h4>
+                <p class="content_block-video-desc add-text">
+                  Небольшое описание видео в несколько строчек, для кого оно,
+                  что в этом видео, кому подходит и тому подобное.
+                </p>
+              </div>
+            </div>
+            <div class="content_block-video-item">
+              <label class="content_block_video-checkbox">
+                <input class="content_block_video-checkbox-input" type="checkbox" name="cart-item" value="1" />
+                <span class="content_block_video-checkbox-box">
+                  <span class="content_block_video-checkbox-mark"></span>
+                </span>
+              </label>
+              <a class="content_block-video-cover" href="#">
+
+                <img class="content_block-video-cover-img" src="images/video3.webp" alt="Название видео в 1 строку" />
+
+                <button class="content_block-video-play" type="button" aria-label="Смотреть видео">
+                  <svg width="36" height="42" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M36 20.7842L0 41.5688V-0.000429153L36 20.7842Z" fill="#FFEED6" />
+                  </svg>
+                </button>
+              </a>
+
+              <div class="content_block-video-info">
+                <div class="content_block-video-top">
+                  <span class="content_block-video-price text">1050 ₽</span>
+                  <a class="content_block-video-buy add-text" href="#">Купить</a>
+                </div>
+                <h4 class="content_block-video-title text">
+                  Название видео в 1 строку
+                </h4>
+                <p class="content_block-video-desc add-text">
+                  Небольшое описание видео в несколько строчек, для кого оно,
+                  что в этом видео, кому подходит и тому подобное.
+                </p>
+              </div>
+            </div>
+            <div class="content_block-video-item">
+              <label class="content_block_video-checkbox">
+                <input class="content_block_video-checkbox-input" type="checkbox" name="cart-item" value="1" />
+                <span class="content_block_video-checkbox-box">
+                  <span class="content_block_video-checkbox-mark"></span>
+                </span>
+              </label>
+              <a class="content_block-video-cover" href="#">
+
+                <img class="content_block-video-cover-img" src="images/video16.webp" alt="Название видео в 1 строку" />
+
+                <button class="content_block-video-play" type="button" aria-label="Смотреть видео">
+                  <svg width="36" height="42" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M36 20.7842L0 41.5688V-0.000429153L36 20.7842Z" fill="#FFEED6" />
+                  </svg>
+                </button>
+              </a>
+
+              <div class="content_block-video-info">
+                <div class="content_block-video-top">
+                  <span class="content_block-video-price text">940 ₽</span>
+                  <a class="content_block-video-buy add-text" href="#">Купить</a>
+                </div>
+                <h4 class="content_block-video-title text">
+                  Название видео в 1 строку
+                </h4>
+                <p class="content_block-video-desc add-text">
+                  Небольшое описание видео в несколько строчек, для кого оно,
+                  что в этом видео, кому подходит и тому подобное.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="content_block-values">
+            <div class="content_block-values_text">
+              <div class="content_block-lessons">
+                <span class="content_block-lessons_text text">Выбрано:</span>
+                <span class="content_block-lessons_how-many text">3 видео урока</span>
+              </div>
+              <div class="content_block-price">
+                <span class="content_block-price_text text">Стоимость:</span>
+                <span class="content_block-price_value text">1270₽</span>
+              </div>
+            </div>
+            <a href="" class="content_block_order-btn">К оформлению
+              <span class="material-symbols-outlined">
+                arrow_forward_ios
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="content_block content_block-orders profile_tab" data-tab-panel="orders">
+          <div class="content_block-orders_item">
+            <div class="content_block-orders_header">
+              <div class="content_block-orders_title sub-headers">
+                Номер заказа:
+                <span class="content_block-orders_number sub-headers">2345HL0876</span>
+              </div>
+
+              <div class="content_block-orders_date text">
+                16.11.2025
+              </div>
+            </div>
+            <div class="content_block-orders_text">
+              <div class="content_block-orders_selected">
+                <span class="orders_selected-text">Выбрано:</span>
+                <span class="orders_selected-value text">3 видео урока</span>
+              </div>
+
+              <div class="content_block-orders_price">
+                <span class="orders_price-text">Стоимость:</span>
+                <span class="orders_price-value">1270₽</span>
+              </div>
+            </div>
+
+            <div class="content_block-orders_videos">
+              <div class="content_block-orders_video">
+                <a href="#" class="orders_video-cover">
+                  <img class="orders_video-cover_img" src="images/video1.webp" alt="Название выбранного видео" />
+
+                  <button class="orders_video-play" type="button" aria-label="Смотреть видео">
+                    <svg width="36" height="42" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M36 20.7842L0 41.5688V-0.000429153L36 20.7842Z" fill="#FFEED6" />
+                    </svg>
+                  </button>
+                </a>
+
+                <div class="orders_video-info">
+                  <div class="orders_video-title text">Название выбранного видео</div>
+                  <div class="orders_video-footer add-text">
+                    <span class="orders_video-price">1000₽</span>
+                    <span class="orders_video-tag">BELLY</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="content_block-orders_video">
+                <a href="#" class="orders_video-cover">
+                  <img class="orders_video-cover_img" src="images/video.webp" alt="Название выбранного видео" />
+                  <button class="orders_video-play" type="button" aria-label="Смотреть видео">
+                    <svg width="36" height="42" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M36 20.7842L0 41.5688V-0.000429153L36 20.7842Z" fill="#FFEED6" />
+                    </svg>
+                  </button>
+                </a>
+
+                <div class="orders_video-info">
+                  <div class="orders_video-title text">Название выбранного видео</div>
+                  <div class="orders_video-footer add-text">
+                    <span class="orders_video-price">1000₽</span>
+                    <span class="orders_video-tag">BELLY</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="content_block-orders_video">
+                <a href="#" class="orders_video-cover">
+                  <img class="orders_video-cover_img" src="images/video3.webp" alt="Название выбранного видео" />
+                  <button class="orders_video-play" type="button" aria-label="Смотреть видео">
+                    <svg width="36" height="42" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M36 20.7842L0 41.5688V-0.000429153L36 20.7842Z" fill="#FFEED6" />
+                    </svg>
+                  </button>
+                </a>
+
+                <div class="orders_video-info">
+                  <div class="orders_video-title text">Название выбранного видео</div>
+                  <div class="orders_video-footer add-text">
+                    <span class="orders_video-price">1000₽</span>
+                    <span class="orders_video-tag">BELLY</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a href="#" class="content_block-orders_btn">
+              Оплатить
+              <span class="material-symbols-outlined">
+                arrow_forward_ios
+              </span>
+            </a>
+          </div>
+          <div class="content_block-orders_bought_item">
+            <div class="content_block-orders_header">
+              <div class="content_block-orders_bought_title text">
+                Номер заказа:
+                <span class="content_block-orders_number text">1145HКС0906</span>
+              </div>
+
+              <div class="content_block-orders_date text">
+                16.11.2025
+              </div>
+            </div>
+            <span class="content_block-orders_bought-text content_block-orders_bought-text_mobile sub-headers">
+              Оплачено
+            </span>
+            <div class="content_block-orders-p text">Поздравляем с выбором качественного материала для занятий!
+              Надеемся, наши уроки подарят массу положительных впечатлений.</div>
+            <div class="content_block-orders_text">
+              <span class="orders_selected-text">Куплено:</span>
+              <span class="orders_selected-value">3 видео урока</span>
+            </div>
+
+            <div class="content_block-orders_bought">
+              <div class="content_block-orders_videos">
+                <div class="content_block-orders_video">
+                  <a href="#" class="orders_video-cover">
+                    <img class="orders_video-cover_img" src="images/video1.webp" alt="Название выбранного видео" />
+
+                    <button class="orders_video-play" type="button" aria-label="Смотреть видео">
+                      <svg width="36" height="42" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M36 20.7842L0 41.5688V-0.000429153L36 20.7842Z" fill="#FFEED6" />
+                      </svg>
+                    </button>
+                  </a>
+
+                  <div class="orders_video-info">
+                    <div class="orders_video-title text">Название выбранного видео</div>
+                    <div class="orders_video-footer add-text">
+                      <span class="orders_video-price">1000₽</span>
+                      <span class="orders_video-tag">BELLY</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="content_block-orders_video">
+                  <a href="#" class="orders_video-cover">
+                    <img class="orders_video-cover_img" src="images/video.webp" alt="Название выбранного видео" />
+                    <button class="orders_video-play" type="button" aria-label="Смотреть видео">
+                      <svg width="36" height="42" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M36 20.7842L0 41.5688V-0.000429153L36 20.7842Z" fill="#FFEED6" />
+                      </svg>
+                    </button>
+                  </a>
+
+                  <div class="orders_video-info">
+                    <div class="orders_video-title text">Название выбранного видео</div>
+                    <div class="orders_video-footer add-text">
+                      <span class="orders_video-price">1000₽</span>
+                      <span class="orders_video-tag">BELLY</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="content_block-orders_video">
+                  <a href="#" class="orders_video-cover">
+                    <img class="orders_video-cover_img" src="images/video3.webp" alt="Название выбранного видео" />
+                    <button class="orders_video-play" type="button" aria-label="Смотреть видео">
+                      <svg width="36" height="42" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M36 20.7842L0 41.5688V-0.000429153L36 20.7842Z" fill="#FFEED6" />
+                      </svg>
+                    </button>
+                  </a>
+
+                  <div class="orders_video-info">
+                    <div class="orders_video-title text">Название выбранного видео</div>
+                    <div class="orders_video-footer add-text">
+                      <span class="orders_video-price">1000₽</span>
+                      <span class="orders_video-tag">BELLY</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+              <span class="content_block-orders_bought-text sub-headers">
+                Оплачено
+              </span>
+            </div>
+          </div>
+          <div class="content_block-orders_bought_item">
+            <div class="content_block-orders_header">
+              <div class="content_block-orders_bought_title text">
+                Номер заказа:
+                <span class="content_block-orders_number text">1145HКС0906</span>
+              </div>
+
+              <div class="content_block-orders_date text">
+                16.11.2025
+              </div>
+            </div>
+            <span class="content_block-orders_bought-text content_block-orders_bought-text_mobile sub-headers">
+              Оплачено
+            </span>
+            <div class="content_block-orders-p text">Поздравляем с выбором качественного материала для занятий!
+              Надеемся, наши уроки подарят массу положительных впечатлений.</div>
+            <div class="content_block-orders_text">
+              <span class="orders_selected-text">Куплено:</span>
+              <span class="orders_selected-value">3 видео урока</span>
+            </div>
+
+            <div class="content_block-orders_bought">
+              <div class="content_block-orders_videos">
+                <div class="content_block-orders_video">
+                  <a href="#" class="orders_video-cover">
+                    <img class="orders_video-cover_img" src="images/video1.webp" alt="Название выбранного видео" />
+
+                    <button class="orders_video-play" type="button" aria-label="Смотреть видео">
+                      <svg width="36" height="42" viewBox="0 0 36 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M36 20.7842L0 41.5688V-0.000429153L36 20.7842Z" fill="#FFEED6" />
+                      </svg>
+                    </button>
+                  </a>
+
+                  <div class="orders_video-info">
+                    <div class="orders_video-title text">Название выбранного видео</div>
+                    <div class="orders_video-footer add-text">
+                      <span class="orders_video-price">1000₽</span>
+                      <span class="orders_video-tag">BELLY</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="content_block-orders_bought-text sub-headers">
+                Оплачено
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="content_block content_block_selled profile_tab" data-tab-panel="selled">
+          <div class="content_block_selled-item">
+            <div class="selled-item_video">
+              <div class="selled_video-cover">
+                <img class="selled_video-img" src="images/video3.webp" alt="Название видео" />
+                <button class="selled_video-play" type="button" aria-label="Смотреть видео">
+                  <svg width="48" height="54" viewBox="0 0 48 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M48 26.9998L0 53.9998V-0.000244141L48 26.9998Z" fill="#FFEED6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="selled-item_info">
+              <div class="selled-item_info-top">
+                <div class="selled-item_info-top_left">
+                  <span class="text">Номер заказа:</span>
+                  <span class="text">1145HКС0906</span>
+                </div>
+                <div class="selled-item_info-date text">10.11.2025</div>
+              </div>
+              <h2 class="selled-item_info-title sub-headers">Название видео, такой длины в 2 строки</h2>
+              <div class="selled-item_info-text">
+                <span class="text">Небольшое описание видео в несколько строчек, для кого оно, что в этом видео, кому
+                  подходит и тому подобное</span>
+                <span class="text">дополнительное описание из скольких частей видео и какие есть доп материалы</span>
+              </div>
+              <div class="selled-item_info-bottom">
+                <span class="selled-item_info-bottom_text text">1000₽</span>
+                <a href="#" class="selled-item_info-bottom_btn">Посмотреть</a>
+              </div>
+            </div>
+          </div>
+          <div class="content_block_selled-item">
+            <div class="selled-item_video">
+              <div class="selled_video-cover">
+                <img class="selled_video-img" src="images/video3.webp" alt="Название видео" />
+                <button class="selled_video-play" type="button" aria-label="Смотреть видео">
+                  <svg width="48" height="54" viewBox="0 0 48 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M48 26.9998L0 53.9998V-0.000244141L48 26.9998Z" fill="#FFEED6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="selled-item_info">
+              <div class="selled-item_info-top">
+                <div class="selled-item_info-top_left">
+                  <span class="text">Номер заказа:</span>
+                  <span class="text">1145HКС0906</span>
+                </div>
+                <div class="selled-item_info-date text">10.11.2025</div>
+              </div>
+              <h2 class="selled-item_info-title sub-headers">Название видео, такой длины в 2 строки</h2>
+              <div class="selled-item_info-text">
+                <span class="text">Небольшое описание видео в несколько строчек, для кого оно, что в этом видео, кому
+                  подходит и тому подобное</span>
+                <span class="text">дополнительное описание из скольких частей видео и какие есть доп материалы</span>
+              </div>
+              <div class="selled-item_info-bottom">
+                <span class="selled-item_info-bottom_text text">1000₽</span>
+                <a href="#" class="selled-item_info-bottom_btn">Посмотреть</a>
+              </div>
+            </div>
+          </div>
+          <div class="content_block_selled-item">
+            <div class="selled-item_video">
+              <div class="selled_video-cover">
+                <img class="selled_video-img" src="images/video3.webp" alt="Название видео" />
+                <button class="selled_video-play" type="button" aria-label="Смотреть видео">
+                  <svg width="48" height="54" viewBox="0 0 48 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M48 26.9998L0 53.9998V-0.000244141L48 26.9998Z" fill="#FFEED6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="selled-item_info">
+              <div class="selled-item_info-top">
+                <div class="selled-item_info-top_left">
+                  <span class="text">Номер заказа:</span>
+                  <span class="text">1145HКС0906</span>
+                </div>
+                <div class="selled-item_info-date text">10.11.2025</div>
+              </div>
+              <h2 class="selled-item_info-title sub-headers">Название видео, такой длины в 2 строки</h2>
+              <div class="selled-item_info-text">
+                <span class="text">Небольшое описание видео в несколько строчек, для кого оно, что в этом видео, кому
+                  подходит и тому подобное</span>
+                <span class="text">дополнительное описание из скольких частей видео и какие есть доп материалы</span>
+              </div>
+              <div class="selled-item_info-bottom">
+                <span class="selled-item_info-bottom_text text">1000₽</span>
+                <a href="#" class="selled-item_info-bottom_btn">Посмотреть</a>
+              </div>
+            </div>
+          </div>
+          <a href="#" class="content_block_selled-btn">Показать все</a>
+        </div>
+        <div class="content_block content_block_settings profile_tab" data-tab-panel="settings">
+          <h2 class="settings_title sub-headers">Личные данные</h2>
+
+          <form class="settings_form" action="#" method="post">
+            <div class="settings_field">
+              <label class="settings_label">
+                <span class="settings_label-inner add-text">Ваше имя</span>
+                <input class="settings_input text" type="text" name="name" value="Анастасия" />
+              </label>
+            </div>
+
+            <div class="settings_field">
+              <label class="settings_label">
+                <span class="settings_label-inner add-text">Email</span>
+                <input class="settings_input text" type="email" name="email" value="aaaaaaaaaaaaaaaa.aaaaaa@mail.ru" />
+              </label>
+            </div>
+
+            <div class="settings_field">
+              <label class="settings_label">
+                <span class="settings_label-inner add-text">Телефон</span>
+                <input class="settings_input text" type="tel" name="phone" value="+7 911 111-11-11" />
+              </label>
+            </div>
+
+            <div class="settings_field settings_field-password">
+              <label class="settings_label">
+                <span class="settings_label-inner add-text">Пароль</span>
+                <input class="settings_input text settings_input-password" type="password" name="password"
+                  value="hkU754Ndcjm" />
+              </label>
+
+              <button class="settings_password-toggle" type="button" aria-label="Показать/скрыть пароль">
+                <span class="material-symbols-outlined">
+                  visibility_lock
+                </span>
+              </button>
+            </div>
+          </form>
+          <a href="#" class="content_block-settings_btn text">Изменить</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer_inner">
+        <div class="footer_inner-icons">
+          <a href="" class="footer_ico"><svg width="16" height="16" viewBox="0 0 21 16" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path d="M19.625 0.5L0.5 6.875L7.12019 9M19.625 0.5L7.12019 9M19.625 0.5L13.7404 15.375L7.12019 9"
+                stroke="#FC9E4F" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="" class="footer_ico">
+            <svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <mask id="path-1-inside-1_33_14" fill="white">
+                <path
+                  d="M0 4.06361C0 3.22041 0.513834 2.88757 1.14625 2.8432L4.09091 2.86538C4.26877 2.86538 4.42688 2.99852 4.48617 3.19822C5.1581 5.63905 5.98814 7.14793 6.97628 8.85651C7.03557 8.98964 7.13439 9.05621 7.2332 9.05621C7.31225 9.05621 7.3913 9.01183 7.45059 8.90089L7.50988 8.6568L7.52964 4.81805C7.52964 4.26331 7.29249 4.17456 6.73913 4.0858C6.52174 4.04142 6.3834 3.81953 6.3834 3.59763C6.3834 3.55325 6.3834 3.50888 6.40316 3.4645C6.67984 2.51036 7.54941 2.02219 8.7747 2.02219L9.88142 2C10.7905 2 11.6206 2.44379 11.6206 3.75296V8.78994C11.6996 8.85651 11.7787 8.90089 11.8775 8.90089C12.0356 8.90089 12.2332 8.78994 12.3913 8.50148C13.419 6.88166 14.585 4.95118 14.7431 3.93047C14.7431 3.88609 14.7628 3.86391 14.7826 3.81953C15 3.33136 15.5534 2.99852 15.7905 2.90976C15.83 2.88757 15.8893 2.86538 15.9684 2.86538H19.0316L19.2292 2.88757C19.5257 2.88757 19.7431 3.10947 19.8419 3.30917C20.0198 3.61982 19.9802 3.95266 20 4.0858V4.24112C19.7036 6.26035 17.6482 8.52367 16.7787 9.98817C16.6601 10.1657 16.6008 10.321 16.6008 10.4763C16.6008 10.6095 16.6601 10.7426 16.7589 10.8757L19.6443 14.9586C19.8024 15.2027 19.8814 15.4911 19.8814 15.7352C19.8814 16.4675 19.2688 16.8891 18.6759 16.9556L18.3399 16.9778H15.336C15.2767 16.9778 15.2372 17 15.1779 17C14.8419 17 14.5652 16.8003 14.3676 16.5784C13.7352 15.713 13.1225 14.8254 12.5099 13.9601C12.3913 13.7825 12.3518 13.7604 12.2332 13.6716C12.0949 14.3151 11.9763 14.9808 11.8379 15.6464L11.7787 16.0237C11.6798 16.4231 11.4229 16.8447 10.9486 16.9556L10.6719 16.9778H8.73518C5.31621 16.9778 2.25296 11.5192 0.0988142 4.7071C0.0395257 4.52959 0 4.2855 0 4.06361ZM11.8775 9.81065C11.3636 9.81065 10.7905 9.47781 10.7905 8.85651V3.75296C10.7905 3.15385 10.5534 2.93195 9.90119 2.93195L8.7747 2.97633C8.14229 2.97633 7.78656 3.08728 7.49012 3.30917C7.94466 3.55325 8.35968 3.88609 8.35968 4.81805V8.72337C8.3004 9.5 7.72727 10.0104 7.17391 10.0104C6.79842 10.0104 6.46245 9.76627 6.26482 9.36686C5.37549 7.85799 4.62451 6.43787 3.97233 4.39645L3.79447 3.81953L1.16601 3.79734C0.810277 3.79734 0.849802 3.81953 0.849802 4.01923C0.849802 4.15237 0.869565 4.32988 0.889328 4.44083L1.30435 5.68343C3.4585 11.9408 6.16601 16.0459 8.73518 16.0459H10.7115C10.9881 16.0459 10.9684 15.6686 11.0277 15.4467L11.4032 13.4941C11.4822 13.2944 11.5415 13.1169 11.6798 12.9615C11.8379 12.784 12.0158 12.7175 12.1937 12.7175C12.5692 12.7175 12.9249 13.0503 13.1621 13.3609L14.8419 15.7574C14.9802 16.0015 15.0988 16.0459 15.1779 16.0459H18.4387C18.7549 16.0459 19.0316 15.9349 19.0316 15.713C19.0316 15.6464 19.0119 15.5577 18.9723 15.4911L16.1067 11.4749C15.8696 11.142 15.7708 10.8092 15.7708 10.4763C15.7708 10.1213 15.8893 9.76627 16.087 9.45562C16.917 8.05769 18.6957 6.06065 19.1107 4.41864L19.17 4.13018C19.1502 4.01923 19.1502 3.93047 19.1304 3.81953H16.0277C15.83 3.90828 15.6719 4.04142 15.5534 4.21893L15.4348 4.64053C14.9802 6.06065 13.7352 8.01331 12.8458 9.36686C12.5494 9.67751 12.2134 9.81065 11.8775 9.81065Z" />
+              </mask>
+              <path
+                d="M0 4.06361C0 3.22041 0.513834 2.88757 1.14625 2.8432L4.09091 2.86538C4.26877 2.86538 4.42688 2.99852 4.48617 3.19822C5.1581 5.63905 5.98814 7.14793 6.97628 8.85651C7.03557 8.98964 7.13439 9.05621 7.2332 9.05621C7.31225 9.05621 7.3913 9.01183 7.45059 8.90089L7.50988 8.6568L7.52964 4.81805C7.52964 4.26331 7.29249 4.17456 6.73913 4.0858C6.52174 4.04142 6.3834 3.81953 6.3834 3.59763C6.3834 3.55325 6.3834 3.50888 6.40316 3.4645C6.67984 2.51036 7.54941 2.02219 8.7747 2.02219L9.88142 2C10.7905 2 11.6206 2.44379 11.6206 3.75296V8.78994C11.6996 8.85651 11.7787 8.90089 11.8775 8.90089C12.0356 8.90089 12.2332 8.78994 12.3913 8.50148C13.419 6.88166 14.585 4.95118 14.7431 3.93047C14.7431 3.88609 14.7628 3.86391 14.7826 3.81953C15 3.33136 15.5534 2.99852 15.7905 2.90976C15.83 2.88757 15.8893 2.86538 15.9684 2.86538H19.0316L19.2292 2.88757C19.5257 2.88757 19.7431 3.10947 19.8419 3.30917C20.0198 3.61982 19.9802 3.95266 20 4.0858V4.24112C19.7036 6.26035 17.6482 8.52367 16.7787 9.98817C16.6601 10.1657 16.6008 10.321 16.6008 10.4763C16.6008 10.6095 16.6601 10.7426 16.7589 10.8757L19.6443 14.9586C19.8024 15.2027 19.8814 15.4911 19.8814 15.7352C19.8814 16.4675 19.2688 16.8891 18.6759 16.9556L18.3399 16.9778H15.336C15.2767 16.9778 15.2372 17 15.1779 17C14.8419 17 14.5652 16.8003 14.3676 16.5784C13.7352 15.713 13.1225 14.8254 12.5099 13.9601C12.3913 13.7825 12.3518 13.7604 12.2332 13.6716C12.0949 14.3151 11.9763 14.9808 11.8379 15.6464L11.7787 16.0237C11.6798 16.4231 11.4229 16.8447 10.9486 16.9556L10.6719 16.9778H8.73518C5.31621 16.9778 2.25296 11.5192 0.0988142 4.7071C0.0395257 4.52959 0 4.2855 0 4.06361ZM11.8775 9.81065C11.3636 9.81065 10.7905 9.47781 10.7905 8.85651V3.75296C10.7905 3.15385 10.5534 2.93195 9.90119 2.93195L8.7747 2.97633C8.14229 2.97633 7.78656 3.08728 7.49012 3.30917C7.94466 3.55325 8.35968 3.88609 8.35968 4.81805V8.72337C8.3004 9.5 7.72727 10.0104 7.17391 10.0104C6.79842 10.0104 6.46245 9.76627 6.26482 9.36686C5.37549 7.85799 4.62451 6.43787 3.97233 4.39645L3.79447 3.81953L1.16601 3.79734C0.810277 3.79734 0.849802 3.81953 0.849802 4.01923C0.849802 4.15237 0.869565 4.32988 0.889328 4.44083L1.30435 5.68343C3.4585 11.9408 6.16601 16.0459 8.73518 16.0459H10.7115C10.9881 16.0459 10.9684 15.6686 11.0277 15.4467L11.4032 13.4941C11.4822 13.2944 11.5415 13.1169 11.6798 12.9615C11.8379 12.784 12.0158 12.7175 12.1937 12.7175C12.5692 12.7175 12.9249 13.0503 13.1621 13.3609L14.8419 15.7574C14.9802 16.0015 15.0988 16.0459 15.1779 16.0459H18.4387C18.7549 16.0459 19.0316 15.9349 19.0316 15.713C19.0316 15.6464 19.0119 15.5577 18.9723 15.4911L16.1067 11.4749C15.8696 11.142 15.7708 10.8092 15.7708 10.4763C15.7708 10.1213 15.8893 9.76627 16.087 9.45562C16.917 8.05769 18.6957 6.06065 19.1107 4.41864L19.17 4.13018C19.1502 4.01923 19.1502 3.93047 19.1304 3.81953H16.0277C15.83 3.90828 15.6719 4.04142 15.5534 4.21893L15.4348 4.64053C14.9802 6.06065 13.7352 8.01331 12.8458 9.36686C12.5494 9.67751 12.2134 9.81065 11.8775 9.81065Z"
+                fill="#FC9E4F" />
+              <path
+                d="M1.14625 2.8432L1.16132 0.843252L1.08368 0.842667L1.00624 0.848102L1.14625 2.8432ZM4.09091 2.86538L4.07584 4.86533L4.08337 4.86538H4.09091V2.86538ZM4.48617 3.19822L6.41443 2.66739L6.40914 2.64815L6.40346 2.62902L4.48617 3.19822ZM6.97628 8.85651L8.80331 8.04289L8.7604 7.94653L8.70759 7.85522L6.97628 8.85651ZM7.45059 8.90089L9.21453 9.84351L9.33416 9.61963L9.39408 9.37297L7.45059 8.90089ZM7.50988 8.6568L9.45337 9.12888L9.50865 8.9013L9.50985 8.6671L7.50988 8.6568ZM7.52964 4.81805L9.52964 4.82834V4.81805H7.52964ZM6.73913 4.0858L6.3391 6.04538L6.38058 6.05385L6.42238 6.06056L6.73913 4.0858ZM6.40316 3.4645L8.23019 4.27811L8.28589 4.15302L8.32403 4.02151L6.40316 3.4645ZM8.7747 2.02219V4.02219H8.79475L8.81479 4.02179L8.7747 2.02219ZM9.88142 2V0H9.86138L9.84133 0.000401868L9.88142 2ZM11.6206 8.78994H9.62055V9.72043L10.3323 10.3198L11.6206 8.78994ZM12.3913 8.50148L10.7025 7.43005L10.6682 7.48409L10.6375 7.54022L12.3913 8.50148ZM14.7431 3.93047L16.7195 4.23661L16.7431 4.08445V3.93047H14.7431ZM15.7905 2.90976L16.4915 4.78288L16.6355 4.72899L16.7696 4.65374L15.7905 2.90976ZM19.0316 2.86538L19.2548 0.877873L19.1435 0.865385H19.0316V2.86538ZM19.2292 2.88757L19.0061 4.87509L19.1173 4.88757H19.2292V2.88757ZM19.8419 3.30917L18.0493 4.19614L18.0762 4.25039L18.1063 4.30293L19.8419 3.30917ZM20 4.0858H22V3.93817L21.9783 3.79213L20 4.0858ZM20 4.24112L21.9788 4.53163L22 4.38715V4.24112H20ZM16.7787 9.98817L18.4417 11.0991L18.4712 11.0549L18.4984 11.0093L16.7787 9.98817ZM16.7589 10.8757L18.3922 9.72147L18.3788 9.70246L18.3649 9.68377L16.7589 10.8757ZM19.6443 14.9586L21.3229 13.8713L21.3009 13.8373L21.2776 13.8043L19.6443 14.9586ZM18.6759 16.9556L18.8077 18.9513L18.8535 18.9483L18.899 18.9431L18.6759 16.9556ZM18.3399 16.9778V18.9778H18.4059L18.4717 18.9735L18.3399 16.9778ZM14.3676 16.5784L12.7528 17.7585L12.8098 17.8365L12.8741 17.9086L14.3676 16.5784ZM12.5099 13.9601L10.8468 15.071L10.8619 15.0935L10.8775 15.1157L12.5099 13.9601ZM12.2332 13.6716L13.4317 12.0705L10.9337 10.2007L10.2779 13.2512L12.2332 13.6716ZM11.8379 15.6464L9.87978 15.2395L9.86981 15.2875L9.8622 15.3359L11.8379 15.6464ZM11.7787 16.0237L13.7201 16.504L13.7409 16.4198L13.7544 16.3342L11.7787 16.0237ZM10.9486 16.9556L11.1085 18.9492L11.2581 18.9372L11.4041 18.9031L10.9486 16.9556ZM10.6719 16.9778V18.9778H10.752L10.8318 18.9714L10.6719 16.9778ZM0.0988142 4.7071L2.00574 4.10409L2.0009 4.08876L1.99581 4.07352L0.0988142 4.7071ZM9.90119 2.93195V0.931953H9.86181L9.82246 0.933503L9.90119 2.93195ZM8.7747 2.97633V4.97633H8.81408L8.85343 4.97478L8.7747 2.97633ZM7.49012 3.30917L6.29163 1.70804L3.7808 3.58745L6.54394 5.0712L7.49012 3.30917ZM8.35968 8.72337L10.3539 8.87561L10.3597 8.7996V8.72337H8.35968ZM6.26482 9.36686L8.05739 8.4799L8.02495 8.41434L7.98781 8.35134L6.26482 9.36686ZM3.97233 4.39645L2.0611 4.98568L2.0641 4.9954L2.06719 5.00509L3.97233 4.39645ZM3.79447 3.81953L5.7057 3.23029L5.27459 1.83195L3.81135 1.8196L3.79447 3.81953ZM1.16601 3.79734L1.18289 1.79741L1.17445 1.79734H1.16601V3.79734ZM0.889328 4.44083L-1.07968 4.79157L-1.05402 4.93562L-1.00766 5.07441L0.889328 4.44083ZM1.30435 5.68343L-0.592644 6.31701L-0.589727 6.32574L-0.586731 6.33445L1.30435 5.68343ZM11.0277 15.4467L12.9599 15.963L12.9782 15.8943L12.9917 15.8244L11.0277 15.4467ZM11.4032 13.4941L9.54355 12.758L9.47455 12.9323L9.43915 13.1164L11.4032 13.4941ZM13.1621 13.3609L14.7998 12.213L14.7764 12.1797L14.7518 12.1473L13.1621 13.3609ZM14.8419 15.7574L16.5819 14.7712L16.5346 14.6879L16.4796 14.6094L14.8419 15.7574ZM18.9723 15.4911L20.692 14.47L20.6492 14.3978L20.6004 14.3295L18.9723 15.4911ZM16.1067 11.4749L14.4779 12.6354L14.4786 12.6365L16.1067 11.4749ZM16.087 9.45562L17.7744 10.5291L17.7909 10.5032L17.8067 10.4767L16.087 9.45562ZM19.1107 4.41864L21.0497 4.90873L21.0607 4.86523L21.0697 4.82129L19.1107 4.41864ZM19.17 4.13018L21.129 4.53283L21.2062 4.15709L21.139 3.77944L19.17 4.13018ZM19.1304 3.81953L21.0994 3.46879L20.8057 1.81953H19.1304V3.81953ZM16.0277 3.81953V1.81953H15.5992L15.2083 1.99508L16.0277 3.81953ZM15.5534 4.21893L13.8903 3.10802L13.714 3.37192L13.6281 3.67743L15.5534 4.21893ZM15.4348 4.64053L17.3396 5.25021L17.3504 5.21631L17.3601 5.18204L15.4348 4.64053ZM12.8458 9.36686L14.2928 10.7476L14.4179 10.6165L14.5173 10.4651L12.8458 9.36686ZM0 4.06361H2C2 4.05471 2.00132 4.12617 1.95611 4.24334C1.90815 4.36765 1.82393 4.50057 1.70241 4.61427C1.4656 4.83584 1.25297 4.84062 1.28625 4.83829L1.14625 2.8432L1.00624 0.848102C0.407109 0.890145 -0.378647 1.08354 -1.03048 1.69343C-1.72524 2.34348 -2 3.21361 -2 4.06361H0ZM1.14625 2.8432L1.13117 4.84314L4.07584 4.86533L4.09091 2.86538L4.10598 0.865441L1.16132 0.843252L1.14625 2.8432ZM4.09091 2.86538V4.86538C3.19567 4.86538 2.70373 4.22168 2.56888 3.76743L4.48617 3.19822L6.40346 2.62902C6.15002 1.77536 5.34188 0.865385 4.09091 0.865385V2.86538ZM4.48617 3.19822L2.5579 3.72906C3.29791 6.41715 4.2289 8.10091 5.24498 9.8578L6.97628 8.85651L8.70759 7.85522C7.74739 6.19495 7.0183 4.86095 6.41443 2.66739L4.48617 3.19822ZM6.97628 8.85651L5.14926 9.67013C5.43932 10.3215 6.1437 11.0562 7.2332 11.0562V9.05621V7.05621C8.12508 7.05621 8.63183 7.65782 8.80331 8.04289L6.97628 8.85651ZM7.2332 9.05621V11.0562C8.20721 11.0562 8.88817 10.4542 9.21453 9.84351L7.45059 8.90089L5.68666 7.95826C5.77764 7.78801 5.94526 7.55452 6.23188 7.36143C6.53018 7.16048 6.88084 7.05621 7.2332 7.05621V9.05621ZM7.45059 8.90089L9.39408 9.37297L9.45337 9.12888L7.50988 8.6568L5.56639 8.18473L5.50711 8.42881L7.45059 8.90089ZM7.50988 8.6568L9.50985 8.6671L9.52962 4.82834L7.52964 4.81805L5.52967 4.80775L5.50991 8.64651L7.50988 8.6568ZM7.52964 4.81805H9.52964C9.52964 4.29423 9.41829 3.37614 8.59024 2.71461C7.98166 2.22841 7.23285 2.13943 7.05588 2.11104L6.73913 4.0858L6.42238 6.06056C6.55015 6.08105 6.56154 6.08715 6.53099 6.07815C6.4966 6.06802 6.30775 6.01088 6.09355 5.83976C5.84744 5.64313 5.6832 5.38986 5.59743 5.1462C5.55982 5.03938 5.54375 4.95296 5.53658 4.90018C5.53292 4.87326 5.53124 4.85259 5.53045 4.83938C5.52965 4.82616 5.52964 4.81873 5.52964 4.81805H7.52964ZM6.73913 4.0858L7.13916 2.12621C7.61288 2.22292 7.93913 2.50399 8.12143 2.76597C8.29746 3.01897 8.3834 3.30814 8.3834 3.59763H6.3834H4.3834C4.3834 4.49334 4.94393 5.76057 6.3391 6.04538L6.73913 4.0858ZM6.3834 3.59763H8.3834C8.3834 3.5573 8.38543 3.64602 8.37359 3.75236C8.35947 3.87921 8.32406 4.06732 8.23019 4.27811L6.40316 3.4645L4.57613 2.65088C4.4625 2.90606 4.41721 3.13855 4.39815 3.30977C4.38137 3.46049 4.3834 3.59359 4.3834 3.59763H6.3834ZM6.40316 3.4645L8.32403 4.02151C8.32666 4.01244 8.32164 4.03252 8.29845 4.06241C8.27551 4.09198 8.25542 4.10457 8.25666 4.10384C8.2687 4.09666 8.41079 4.02219 8.7747 4.02219V2.02219V0.0221893C7.04128 0.0221893 5.09905 0.780569 4.48229 2.90749L6.40316 3.4645ZM8.7747 2.02219L8.81479 4.02179L9.92151 3.9996L9.88142 2L9.84133 0.000401868L8.73461 0.0225912L8.7747 2.02219ZM9.88142 2V4C9.95073 4 9.97363 4.00897 9.95888 4.00452C9.94051 3.99897 9.87281 3.97459 9.79216 3.90563C9.70569 3.8317 9.65078 3.74588 9.62466 3.68181C9.60194 3.62609 9.62055 3.63536 9.62055 3.75296H11.6206H13.6206C13.6206 2.6508 13.2518 1.60091 12.3916 0.865449C11.5881 0.178395 10.6262 0 9.88142 0V2ZM11.6206 3.75296H9.62055V8.78994H11.6206H13.6206V3.75296H11.6206ZM11.6206 8.78994L10.3323 10.3198C10.5711 10.5209 11.0984 10.9009 11.8775 10.9009V8.90089V6.90089C12.4589 6.90089 12.8281 7.19211 12.9088 7.2601L11.6206 8.78994ZM11.8775 8.90089V10.9009C13.017 10.9009 13.7759 10.1365 14.1451 9.46274L12.3913 8.50148L10.6375 7.54022C10.6905 7.44337 11.0542 6.90089 11.8775 6.90089V8.90089ZM12.3913 8.50148L14.0801 9.57291C14.598 8.75655 15.1777 7.82019 15.6523 6.94307C16.0845 6.14438 16.5813 5.12908 16.7195 4.23661L14.7431 3.93047L12.7667 3.62433C12.767 3.62177 12.7609 3.65943 12.7334 3.74555C12.7069 3.82868 12.6671 3.93638 12.6107 4.07003C12.4969 4.3398 12.3364 4.66601 12.1343 5.03955C11.7294 5.7878 11.2123 6.62658 10.7025 7.43005L12.3913 8.50148ZM14.7431 3.93047H16.7431C16.7431 4.07372 16.7264 4.22064 16.6913 4.36701C16.6571 4.50964 16.6128 4.62041 16.5825 4.68862C16.5584 4.74274 16.5328 4.79098 16.547 4.7634C16.5532 4.75124 16.5803 4.69905 16.6096 4.63314L14.7826 3.81953L12.9556 3.00591C12.975 2.96219 12.9922 2.92942 12.9892 2.93528C12.9885 2.93673 12.9889 2.93588 12.9876 2.9384C12.9868 2.93989 12.9856 2.94218 12.9843 2.94481C12.9817 2.94993 12.9774 2.95824 12.9725 2.96822C12.9627 2.98767 12.9466 3.02052 12.9284 3.06138C12.8906 3.14623 12.8401 3.27365 12.8016 3.4343C12.7622 3.5987 12.7431 3.76504 12.7431 3.93047H14.7431ZM14.7826 3.81953L16.6096 4.63314C16.5713 4.71932 16.5329 4.76685 16.5216 4.78009C16.5097 4.794 16.5091 4.79205 16.5246 4.77973C16.5395 4.76792 16.5555 4.75745 16.5657 4.75153C16.5701 4.74898 16.5688 4.74994 16.5607 4.7539C16.5542 4.75703 16.5309 4.76814 16.4915 4.78288L15.7905 2.90976L15.0895 1.03665C14.7507 1.16344 14.372 1.38073 14.0337 1.65C13.696 1.91876 13.2418 2.36324 12.9556 3.00591L14.7826 3.81953ZM15.7905 2.90976L16.7696 4.65374C16.5545 4.77446 16.2798 4.86538 15.9684 4.86538V2.86538V0.865385C15.4988 0.865385 15.1056 1.00069 14.8115 1.16579L15.7905 2.90976ZM15.9684 2.86538V4.86538H19.0316V2.86538V0.865385H15.9684V2.86538ZM19.0316 2.86538L18.8085 4.8529L19.0061 4.87509L19.2292 2.88757L19.4524 0.900062L19.2548 0.877873L19.0316 2.86538ZM19.2292 2.88757V4.88757C18.853 4.88757 18.5615 4.74149 18.3843 4.60412C18.2213 4.47776 18.1176 4.3342 18.0493 4.19614L19.8419 3.30917L21.6345 2.4222C21.3547 1.85676 20.5843 0.887574 19.2292 0.887574V2.88757ZM19.8419 3.30917L18.1063 4.30293C18.0093 4.13366 17.9936 3.9961 17.9916 3.9766C17.9907 3.96815 17.9914 3.96954 17.9931 4.01957C17.9934 4.02912 17.9941 4.04804 17.9946 4.06375C17.9952 4.08083 17.9962 4.10416 17.9975 4.12997C17.9988 4.15561 18.0008 4.18981 18.0042 4.22879C18.0075 4.26716 18.0127 4.31921 18.0217 4.37946L20 4.0858L21.9783 3.79213C21.9848 3.83574 21.9881 3.86959 21.9897 3.88831C21.9913 3.90764 21.992 3.92073 21.9922 3.92392C21.9922 3.9242 21.9921 3.92337 21.9908 3.88436C21.9888 3.82484 21.9846 3.69864 21.9689 3.55151C21.9372 3.25464 21.8523 2.79533 21.5775 2.31542L19.8419 3.30917ZM20 4.0858H18V4.24112H20H22V4.0858H20ZM20 4.24112L18.0212 3.95062C17.9418 4.49134 17.5778 5.24526 16.9341 6.22246C16.6287 6.68606 16.3066 7.13389 15.9769 7.59767C15.6643 8.0376 15.325 8.51908 15.059 8.96707L16.7787 9.98817L18.4984 11.0093C18.6671 10.725 18.9108 10.3744 19.2374 9.91495C19.5469 9.47937 19.9202 8.96058 20.2744 8.42288C20.9499 7.39749 21.7617 6.01014 21.9788 4.53163L20 4.24112ZM16.7787 9.98817L15.1156 8.87725C14.8768 9.23468 14.6008 9.77801 14.6008 10.4763H16.6008H18.6008C18.6008 10.864 18.4433 11.0967 18.4417 11.0991L16.7787 9.98817ZM16.6008 10.4763H14.6008C14.6008 11.2107 14.9243 11.7597 15.1529 12.0677L16.7589 10.8757L18.3649 9.68377C18.3959 9.72549 18.6008 10.0082 18.6008 10.4763H16.6008ZM16.7589 10.8757L15.1256 12.03L18.011 16.1128L19.6443 14.9586L21.2776 13.8043L18.3922 9.72147L16.7589 10.8757ZM19.6443 14.9586L17.9657 16.0459C17.9338 15.9967 17.9159 15.9534 17.9048 15.9161C17.8943 15.8807 17.8814 15.8221 17.8814 15.7352H19.8814H21.8814C21.8814 15.1019 21.6889 14.4364 21.3229 13.8713L19.6443 14.9586ZM19.8814 15.7352H17.8814C17.8814 15.632 17.9046 15.5075 17.9627 15.3826C18.0191 15.2613 18.0933 15.1715 18.1605 15.1108C18.281 15.0019 18.3859 14.9756 18.4527 14.9681L18.6759 16.9556L18.899 18.9431C20.1023 18.808 21.8814 17.8441 21.8814 15.7352H19.8814ZM18.6759 16.9556L18.5441 14.96L18.2081 14.9822L18.3399 16.9778L18.4717 18.9735L18.8077 18.9513L18.6759 16.9556ZM18.3399 16.9778V14.9778H15.336V16.9778V18.9778H18.3399V16.9778ZM15.336 16.9778V14.9778C15.1934 14.9778 15.0717 14.9915 14.9778 15.0065C14.9325 15.0138 14.8947 15.0212 14.8684 15.0267C14.844 15.0318 14.8224 15.0367 14.8187 15.0375C14.8101 15.0394 14.8193 15.0373 14.8312 15.0349C14.845 15.032 14.8702 15.027 14.9025 15.0218C14.9705 15.0109 15.0649 15 15.1779 15V17V19C15.3204 19 15.4421 18.9864 15.536 18.9713C15.5813 18.964 15.6191 18.9566 15.6454 18.9511C15.6698 18.946 15.6914 18.9411 15.6951 18.9403C15.7038 18.9384 15.6945 18.9405 15.6827 18.943C15.6688 18.9458 15.6437 18.9509 15.6113 18.956C15.5434 18.9669 15.4489 18.9778 15.336 18.9778V16.9778ZM15.1779 17V15C15.4199 15 15.6057 15.0745 15.7133 15.1361C15.8119 15.1924 15.8566 15.2432 15.8611 15.2482L14.3676 16.5784L12.8741 17.9086C13.241 18.3205 14.0173 19 15.1779 19V17ZM14.3676 16.5784L15.9824 15.3984C15.3613 14.5485 14.7738 13.6966 14.1422 12.8044L12.5099 13.9601L10.8775 15.1157C11.4713 15.9543 12.1091 16.8776 12.7528 17.7585L14.3676 16.5784ZM12.5099 13.9601L14.173 12.8491C14.0847 12.7171 13.9566 12.536 13.7732 12.3559C13.6822 12.2665 13.5999 12.199 13.5396 12.1519C13.4969 12.1186 13.4338 12.0721 13.4317 12.0705L12.2332 13.6716L11.0347 15.2727C11.0474 15.2822 11.0775 15.3046 11.0781 15.3051C11.0875 15.3121 11.0858 15.3109 11.08 15.3064C11.0641 15.294 11.0213 15.2598 10.9699 15.2092C10.8656 15.1067 10.8164 15.0255 10.8468 15.071L12.5099 13.9601ZM12.2332 13.6716L10.2779 13.2512C10.1508 13.8423 9.9897 14.7106 9.87978 15.2395L11.8379 15.6464L13.7961 16.0534C13.9629 15.2509 14.0389 14.7879 14.1885 14.092L12.2332 13.6716ZM11.8379 15.6464L9.8622 15.3359L9.80291 15.7131L11.7787 16.0237L13.7544 16.3342L13.8137 15.957L11.8379 15.6464ZM11.7787 16.0237L9.83719 15.5433C9.84129 15.5268 9.86089 15.4503 9.94502 15.3455C10.0441 15.2222 10.2297 15.0698 10.4931 15.0082L10.9486 16.9556L11.4041 18.9031C12.9269 18.5469 13.5353 17.2511 13.7201 16.504L11.7787 16.0237ZM10.9486 16.9556L10.7887 14.962L10.5121 14.9842L10.6719 16.9778L10.8318 18.9714L11.1085 18.9492L10.9486 16.9556ZM10.6719 16.9778V14.9778H8.73518V16.9778V18.9778H10.6719V16.9778ZM8.73518 16.9778V14.9778C8.11491 14.9778 7.01638 14.4236 5.61198 12.2954C4.2935 10.2974 3.05607 7.42557 2.00574 4.10409L0.0988142 4.7071L-1.80811 5.31011C-0.704292 8.80076 0.666973 12.0642 2.27339 14.4986C3.7939 16.8027 5.93647 18.9778 8.73518 18.9778V16.9778ZM0.0988142 4.7071L1.99581 4.07352C1.99955 4.08474 2.00195 4.0929 2.00331 4.09774C2.00469 4.10265 2.00534 4.10538 2.00546 4.10589C2.00559 4.10646 2.00459 4.10218 2.00331 4.09399C2.00206 4.08593 2.00109 4.07765 2.0005 4.07042C1.9999 4.06301 2 4.0605 2 4.06361H0H-2C-2 4.4828 -1.93119 4.94244 -1.79818 5.34068L0.0988142 4.7071ZM11.8775 9.81065V7.81065C12.0188 7.81065 12.1893 7.8484 12.3667 7.98593C12.4652 8.06229 12.5761 8.17904 12.6619 8.34382C12.7507 8.51421 12.7905 8.69433 12.7905 8.85651H10.7905H8.79051C8.79051 9.85644 9.27874 10.6532 9.91591 11.1472C10.5083 11.6065 11.2223 11.8107 11.8775 11.8107V9.81065ZM10.7905 8.85651H12.7905V3.75296H10.7905H8.79051V8.85651H10.7905ZM10.7905 3.75296H12.7905C12.7905 3.26536 12.7078 2.35253 11.9491 1.65018C11.2334 0.987554 10.3554 0.931953 9.90119 0.931953V2.93195V4.93195C10.0991 4.93195 9.6658 4.9873 9.2317 4.5854C8.75467 4.14377 8.79051 3.64145 8.79051 3.75296H10.7905ZM9.90119 2.93195L9.82246 0.933503L8.69597 0.977882L8.7747 2.97633L8.85343 4.97478L9.97992 4.9304L9.90119 2.93195ZM8.7747 2.97633V0.976331C7.8842 0.976331 7.05129 1.13941 6.29163 1.70804L7.49012 3.30917L8.6886 4.91031C8.67113 4.92338 8.64295 4.94192 8.60691 4.95958C8.57103 4.97715 8.54266 4.98637 8.52874 4.99013C8.51672 4.99339 8.52614 4.98967 8.56613 4.9853C8.60701 4.98083 8.67372 4.97633 8.7747 4.97633V2.97633ZM7.49012 3.30917L6.54394 5.0712C6.67445 5.14128 6.56271 5.1043 6.45496 4.94982C6.40052 4.87177 6.37229 4.80056 6.36034 4.75742C6.35001 4.72014 6.35968 4.73215 6.35968 4.81805H8.35968H10.3597C10.3597 4.04382 10.1822 3.30156 9.73575 2.66149C9.30685 2.04659 8.76033 1.72114 8.4363 1.54714L7.49012 3.30917ZM8.35968 4.81805H6.35968V8.72337H8.35968H10.3597V4.81805H8.35968ZM8.35968 8.72337L6.36549 8.57113C6.37114 8.49707 6.40889 8.37551 6.52266 8.25926C6.62254 8.15719 6.83692 8.01035 7.17391 8.01035V10.0104V12.0104C8.94582 12.0104 10.2289 10.5128 10.3539 8.87561L8.35968 8.72337ZM7.17391 10.0104V8.01035C7.74841 8.01035 8.01082 8.38579 8.05739 8.4799L6.26482 9.36686L4.47226 10.2538C4.91408 11.1468 5.84843 12.0104 7.17391 12.0104V10.0104ZM6.26482 9.36686L7.98781 8.35134C7.1387 6.9107 6.46707 5.63335 5.87747 3.78781L3.97233 4.39645L2.06719 5.00509C2.78195 7.24239 3.61228 8.80528 4.54183 10.3824L6.26482 9.36686ZM3.97233 4.39645L5.88356 3.80722L5.7057 3.23029L3.79447 3.81953L1.88324 4.40876L2.0611 4.98568L3.97233 4.39645ZM3.79447 3.81953L3.81135 1.8196L1.18289 1.79741L1.16601 3.79734L1.14912 5.79727L3.77758 5.81946L3.79447 3.81953ZM1.16601 3.79734V1.79734C1.08681 1.79734 0.916293 1.797 0.743373 1.81641C0.64004 1.82802 0.063938 1.88144 -0.448596 2.33359C-1.07416 2.88546 -1.13517 3.58429 -1.14705 3.77769C-1.15354 3.88323 -1.15115 3.9748 -1.15082 3.9915C-1.15006 4.03026 -1.1502 4.02011 -1.1502 4.01923H0.849802H2.8498C2.8498 3.96843 2.84843 3.9139 2.84842 3.91322C2.84797 3.89048 2.85005 3.94755 2.84542 4.02293C2.83725 4.156 2.78859 4.81184 2.19761 5.3332C1.71966 5.75483 1.20037 5.79024 1.18968 5.79144C1.1094 5.80045 1.06734 5.79734 1.16601 5.79734V3.79734ZM0.849802 4.01923H-1.1502C-1.1502 4.2964 -1.11484 4.59416 -1.07968 4.79157L0.889328 4.44083L2.85833 4.09009C2.85915 4.09465 2.85841 4.09098 2.85685 4.0794C2.85538 4.06854 2.85381 4.0553 2.85243 4.04139C2.85104 4.02732 2.85022 4.01626 2.84981 4.00933C2.84935 4.00141 2.8498 4.00519 2.8498 4.01923H0.849802ZM0.889328 4.44083L-1.00766 5.07441L-0.592644 6.31701L1.30435 5.68343L3.20134 5.04985L2.78632 3.80725L0.889328 4.44083ZM1.30435 5.68343L-0.586731 6.33445C0.521563 9.55383 1.80982 12.3377 3.22626 14.3589C4.55113 16.2495 6.39361 18.0459 8.73518 18.0459V16.0459V14.0459C8.50758 14.0459 7.71172 13.7897 6.502 12.0634C5.38386 10.4678 4.24128 8.07043 3.19543 5.03242L1.30435 5.68343ZM8.73518 16.0459V18.0459H10.7115V16.0459V14.0459H8.73518V16.0459ZM10.7115 16.0459V18.0459C11.2984 18.0459 11.8708 17.8198 12.299 17.3819C12.661 17.0118 12.8056 16.6057 12.8648 16.4106C12.9274 16.2045 12.957 16.012 12.9663 15.9545C12.9852 15.8379 12.9776 15.8968 12.9599 15.963L11.0277 15.4467L9.09545 14.9305C9.04812 15.1076 9.02069 15.2969 9.01801 15.3135C9.00572 15.3891 9.01184 15.3325 9.03736 15.2484C9.05954 15.1754 9.15344 14.8774 9.43949 14.585C9.59465 14.4263 9.79526 14.281 10.0394 14.1804C10.2816 14.0804 10.5146 14.0459 10.7115 14.0459V16.0459ZM11.0277 15.4467L12.9917 15.8244L13.3672 13.8718L11.4032 13.4941L9.43915 13.1164L9.06365 15.0691L11.0277 15.4467ZM11.4032 13.4941L13.2628 14.2302C13.2751 14.1991 13.2869 14.1686 13.2956 14.1464C13.3051 14.122 13.3117 14.1052 13.3176 14.0904C13.3296 14.0603 13.3314 14.0575 13.3271 14.0666C13.3219 14.0775 13.3069 14.1081 13.2809 14.1493C13.2541 14.1918 13.2186 14.241 13.1734 14.2917L11.6798 12.9615L10.1863 11.6313C9.75558 12.115 9.56493 12.704 9.54355 12.758L11.4032 13.4941ZM11.6798 12.9615L13.1734 14.2917C13.0834 14.3927 12.9434 14.51 12.7487 14.5974C12.554 14.6848 12.3602 14.7175 12.1937 14.7175V12.7175V10.7175C11.4437 10.7175 10.7229 11.0289 10.1863 11.6313L11.6798 12.9615ZM12.1937 12.7175V14.7175C11.9891 14.7175 11.8285 14.6719 11.7252 14.6305C11.6248 14.5902 11.5644 14.5483 11.5428 14.5324C11.5082 14.5069 11.5259 14.5137 11.5723 14.5745L13.1621 13.3609L14.7518 12.1473C14.561 11.8975 14.2823 11.5826 13.9167 11.313C13.5657 11.0542 12.9705 10.7175 12.1937 10.7175V12.7175ZM13.1621 13.3609L11.5243 14.5089L13.2042 16.9054L14.8419 15.7574L16.4796 14.6094L14.7998 12.213L13.1621 13.3609ZM14.8419 15.7574L13.1019 16.7436C13.4225 17.3091 14.0856 18.0459 15.1779 18.0459V16.0459V14.0459C15.563 14.0459 15.9275 14.1699 16.2137 14.3795C16.4589 14.559 16.5647 14.741 16.5819 14.7712L14.8419 15.7574ZM15.1779 16.0459V18.0459H18.4387V16.0459V14.0459H15.1779V16.0459ZM18.4387 16.0459V18.0459C18.7894 18.0459 19.2802 17.9904 19.7629 17.7441C20.2754 17.4825 21.0316 16.8334 21.0316 15.713H19.0316H17.0316C17.0316 15.3226 17.1625 14.9562 17.3775 14.6667C17.5756 14.3997 17.8012 14.2544 17.9446 14.1812C18.2099 14.0458 18.4043 14.0459 18.4387 14.0459V16.0459ZM19.0316 15.713H21.0316C21.0316 15.3406 20.9406 14.8886 20.692 14.47L18.9723 15.4911L17.2526 16.5122C17.1544 16.3468 17.105 16.1991 17.0786 16.0953C17.0519 15.9906 17.0316 15.8633 17.0316 15.713H19.0316ZM18.9723 15.4911L20.6004 14.3295L17.7348 10.3132L16.1067 11.4749L14.4786 12.6365L17.3443 16.6528L18.9723 15.4911ZM16.1067 11.4749L17.7355 10.3143C17.7251 10.2996 17.7375 10.3136 17.751 10.3547C17.7648 10.3969 17.7708 10.4406 17.7708 10.4763H15.7708H13.7708C13.7708 11.2422 14.0093 11.9778 14.4779 12.6354L16.1067 11.4749ZM15.7708 10.4763H17.7708C17.7708 10.5214 17.7633 10.5471 17.7618 10.552C17.7603 10.5566 17.7627 10.5476 17.7744 10.5291L16.087 9.45562L14.3995 8.3821C14.0331 8.95807 13.7708 9.68017 13.7708 10.4763H15.7708ZM16.087 9.45562L17.8067 10.4767C18.1849 9.83962 18.6999 9.19089 19.4062 8.15637C20.0053 7.27884 20.7463 6.10916 21.0497 4.90873L19.1107 4.41864L17.1716 3.92855C17.06 4.37013 16.7042 5.01998 16.1027 5.90095C15.6084 6.62493 14.819 7.6737 14.3673 8.43453L16.087 9.45562ZM19.1107 4.41864L21.0697 4.82129L21.129 4.53283L19.17 4.13018L17.2109 3.72753L17.1516 4.01599L19.1107 4.41864ZM19.17 4.13018L21.139 3.77944C21.1446 3.81081 21.146 3.83393 21.1405 3.77789C21.1361 3.73408 21.1248 3.6111 21.0994 3.46879L19.1304 3.81953L17.1614 4.17026C17.1558 4.1389 17.1544 4.11577 17.1599 4.17181C17.1643 4.21562 17.1756 4.3386 17.201 4.48091L19.17 4.13018ZM19.1304 3.81953V1.81953H16.0277V3.81953V5.81953H19.1304V3.81953ZM16.0277 3.81953L15.2083 1.99508C14.6734 2.23531 14.2207 2.61328 13.8903 3.10802L15.5534 4.21893L17.2164 5.32985C17.1746 5.39251 17.1188 5.45711 17.0491 5.51578C16.9796 5.57432 16.9093 5.61603 16.8471 5.64398L16.0277 3.81953ZM15.5534 4.21893L13.6281 3.67743L13.5095 4.09903L15.4348 4.64053L17.3601 5.18204L17.4787 4.76044L15.5534 4.21893ZM15.4348 4.64053L13.53 4.03085C13.1755 5.13832 12.1066 6.84978 11.1744 8.26864L12.8458 9.36686L14.5173 10.4651C15.3638 9.17685 16.785 6.98298 17.3396 5.25021L15.4348 4.64053ZM12.8458 9.36686L11.3989 7.98613C11.4149 7.96937 11.469 7.91971 11.5675 7.87618C11.6672 7.83207 11.7757 7.81065 11.8775 7.81065V9.81065V11.8107C12.7945 11.8107 13.6434 11.4281 14.2928 10.7476L12.8458 9.36686Z"
+                fill="#FC9E4F" mask="url(#path-1-inside-1_33_14)" />
+            </svg>
+          </a>
+        </div>
+        <a href="#" class="footer_policy add-text">Политика конфеденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

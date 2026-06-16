@@ -54,9 +54,18 @@
 
 В ходе работы были полностью спроектированы и сверстаны следующие ключевые экраны системы:
 
+1. **Главная страница и Разводящие Категории:** Точки входа пользователей с быстрым поиском и кастомными карточками направлений (Belly / Fit / Dance).
+
 <img width="1903" height="955" alt="image" src="https://github.com/user-attachments/assets/815a392c-6781-49c5-bdb9-b7cd9457c199" />
 
-1. **Главная страница и Разводящие Категории:** Точки входа пользователей с быстрым поиском и кастомными карточками направлений (Belly / Fit / Dance).
+<img width="1483" height="900" alt="image" src="https://github.com/user-attachments/assets/65b9ca3a-3617-4b6f-a62e-b3e375ba7e95" />
+
+<img width="1373" height="890" alt="image" src="https://github.com/user-attachments/assets/9a3b3f4d-2066-4f7d-9475-cc999faf178d" />
+
+<img width="1395" height="891" alt="image" src="https://github.com/user-attachments/assets/55a8d710-1a9f-4774-b52c-93c386339538" />
+
+
+2. **Интерфейс Авторизации и Регистрации:** Модальные формы с проработанным UX и защитой от некорректного ввода.
 
 <img width="1310" height="816" alt="image" src="https://github.com/user-attachments/assets/2cb604a8-1d32-4c05-907d-b4ee3fe415f3" />
 
@@ -64,14 +73,26 @@
 
 <img width="1200" height="775" alt="image" src="https://github.com/user-attachments/assets/cc6a8d22-bf60-4285-8715-c648c493e08a" />
 
+3. **Плейлисты и Видео архив:** Сетка аудиоплееров и видео с возможностью прослушивания треков и просмотра видео прямо внутри платформы.
 
-2. **Интерфейс Авторизации и Регистрации:** Модальные формы с проработанным UX и защитой от некорректного ввода.
+<img width="1180" height="888" alt="image" src="https://github.com/user-attachments/assets/c86adcfe-fed8-4c41-9e12-d05dfcb2512c" />
 
-3. **Плейлисты и Музыкальный архив:** Сетка аудиоплееров с возможностью прослушивания треков прямо внутри платформы.
+<img width="1268" height="878" alt="image" src="https://github.com/user-attachments/assets/d374e5ea-1c27-4c3c-bdc0-44b30b4c31db" />
 
 4. **Корзина и Страница Оформления заказа:** Чистый интерфейс подтверждения покупки выбранных видео-уроков.
 
+<img width="1286" height="885" alt="image" src="https://github.com/user-attachments/assets/44545cbc-2ef7-4cd5-83f8-0d794b52b61d" />
+
+<img width="1340" height="882" alt="image" src="https://github.com/user-attachments/assets/4eaf09a9-ce1a-4ddc-ac16-9833aef5433b" />
+
+<img width="1311" height="887" alt="image" src="https://github.com/user-attachments/assets/51de9aa6-b486-4024-9702-1badf70d6c09" />
+
+<img width="1316" height="857" alt="image" src="https://github.com/user-attachments/assets/6927cd08-6376-4ef1-b37d-26acfd9ba5f7" />
+
+
 5. **Страница Видео-урока:** Проигрыватель с разбивкой занятия на этапы (Этап 1, Этап 2, Этап 3) и секцией скачивания дополнительных материалов (.word, .mp3, .txt).
+
+<img width="1342" height="887" alt="image" src="https://github.com/user-attachments/assets/cfac5ee6-2110-4477-8537-834c208322cf" />
 
 ---
 *Проект полностью завершен, развернут на целевом сервере и успешно функционирует в качестве коммерческого продукта.*
